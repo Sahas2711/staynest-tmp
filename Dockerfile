@@ -1,21 +1,16 @@
-# Use OpenJDK 17 as base
-FROM openjdk:17-jdk-slim
-
+# Stage 1: Build the Spring Boot JAR
+FROM maven:3.9.5-eclipse-temurin-17 AS build
 WORKDIR /app
+COPY . .
+RUN mvn clean package -DskipTests
 
-# Copy backend code and build using Maven
-COPY StayNest/ ./
-RUN apt-get update && apt-get install -y maven && mvn clean package -DskipTests
+# Stage 2: Run the JAR
+FROM eclipse-temurin:17-jdk-slim
+WORKDIR /app
+COPY --from=build /app/target/*.jar app.jar
 
-# Copy built JAR
-COPY target/*.jar app.jar
+# Expose port 8080 (Render expects this)
+EXPOSE 8080
 
-# Environment variables (optional – can also set via docker-compose)
-ENV SPRING_DATASOURCE_URL=jdbc:mysql://db:3306/StayNest
-ENV SPRING_DATASOURCE_USERNAME=root
-ENV SPRING_DATASOURCE_PASSWORD=Pass@12345
-ENV SERVER_PORT=8086
-
-EXPOSE 8086
-
-CMD ["java", "-jar", "/app/app.jar"]
+# Default command to run the application
+ENTRYPOINT ["java", "-jar", "app.jar"]
