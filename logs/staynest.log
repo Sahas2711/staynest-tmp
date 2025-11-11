@@ -1,0 +1,659 @@
+2025-09-11T07:37:33.018+05:30  INFO 12528 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Starting StayNestApplication using Java 22 with PID 12528 (D:\StayNest\StayNest\target\classes started by hp in D:\StayNest\StayNest)
+2025-09-11T07:37:33.038+05:30 DEBUG 12528 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-09-11T07:37:33.040+05:30  INFO 12528 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-09-11T07:37:34.563+05:30  INFO 12528 --- [StayNest] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11T07:37:34.704+05:30  INFO 12528 --- [StayNest] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 123 ms. Found 5 JPA repository interfaces.
+2025-09-11T07:37:36.531+05:30  INFO 12528 --- [StayNest] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2025-09-11T07:37:36.576+05:30  INFO 12528 --- [StayNest] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-11T07:37:36.576+05:30  INFO 12528 --- [StayNest] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-09-11T07:37:36.728+05:30  INFO 12528 --- [StayNest] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-11T07:37:36.729+05:30  INFO 12528 --- [StayNest] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3577 ms
+2025-09-11T07:37:37.268+05:30  INFO 12528 --- [StayNest] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11T07:37:37.563+05:30  INFO 12528 --- [StayNest] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-09-11T07:37:37.677+05:30  INFO 12528 --- [StayNest] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-11T07:37:38.498+05:30  INFO 12528 --- [StayNest] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11T07:37:38.539+05:30  INFO 12528 --- [StayNest] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-11T07:37:39.748+05:30  WARN 12528 --- [StayNest] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 08S01
+2025-09-11T07:37:39.749+05:30 ERROR 12528 --- [StayNest] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-09-11T07:37:39.752+05:30  WARN 12528 --- [StayNest] [main] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
+
+org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:336) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:129) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:81) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:226) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:194) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1442) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1513) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveConstructorArguments(ConstructorResolver.java:691) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:513) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyPropertyValues(AbstractAutowireCapableBeanFactory.java:1725) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1474) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1745) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1628) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:785) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:768) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1683) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1628) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:785) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:768) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:230) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:184) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:179) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAdaptableBeans(ServletContextInitializerBeans.java:164) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:96) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:271) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:245) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:52) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4464) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145) ~[na:na]
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:772) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145) ~[na:na]
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:203) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:412) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:870) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:438) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:128) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:107) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:517) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:219) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:193) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:167) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-6.2.8.jar:6.2.8]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.3.jar:3.5.3]
+	at com.mit.StayNest.StayNestApplication.main(StayNestApplication.java:9) ~[classes/:na]
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:165) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:55) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:837) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:420) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:238) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:139) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:368) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:205) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:483) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:571) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:101) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-6.3.0.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:126) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:483) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	... 120 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:52) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:95) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:140) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:156) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:79) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:142) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:961) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	... 133 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:752) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:144) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:53) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	... 136 common frames omitted
+
+2025-09-11T07:37:39.832+05:30  WARN 12528 --- [StayNest] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-11T07:37:39.833+05:30  WARN 12528 --- [StayNest] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-09-11T07:37:39.852+05:30  INFO 12528 --- [StayNest] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (null)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11T07:37:41.716+05:30  INFO 12528 --- [StayNest] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11T07:37:41.748+05:30  INFO 12528 --- [StayNest] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-11T07:37:42.784+05:30  WARN 12528 --- [StayNest] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 08S01
+2025-09-11T07:37:42.785+05:30 ERROR 12528 --- [StayNest] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-09-11T07:37:42.799+05:30 ERROR 12528 --- [StayNest] [main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+2025-09-11T07:37:42.805+05:30 ERROR 12528 --- [StayNest] [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthenticationFilter': Unsatisfied dependency expressed through field 'userDetailsService': Error creating bean with name 'customUserDetailService': Unsatisfied dependency expressed through field 'userRepo': Error creating bean with name 'userRepository' defined in com.mit.StayNest.Repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2025-09-11T07:37:42.878+05:30  INFO 12528 --- [StayNest] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-11T07:37:42.900+05:30  WARN 12528 --- [StayNest] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2025-09-11T07:37:42.925+05:30  INFO 12528 --- [StayNest] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-11T07:37:42.959+05:30 ERROR 12528 --- [StayNest] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Unable to start web server
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:170) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-6.2.8.jar:6.2.8]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.3.jar:3.5.3]
+	at com.mit.StayNest.StayNestApplication.main(StayNestApplication.java:9) ~[classes/:na]
+Caused by: org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:147) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:107) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:517) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:219) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:193) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:167) ~[spring-boot-3.5.3.jar:3.5.3]
+	... 8 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jwtAuthenticationFilter': Unsatisfied dependency expressed through field 'userDetailsService': Error creating bean with name 'customUserDetailService': Unsatisfied dependency expressed through field 'userRepo': Error creating bean with name 'userRepository' defined in com.mit.StayNest.Repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:788) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:768) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.getOrderedBeansOfType(ServletContextInitializerBeans.java:230) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:184) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAsRegistrationBean(ServletContextInitializerBeans.java:179) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.addAdaptableBeans(ServletContextInitializerBeans.java:164) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.ServletContextInitializerBeans.<init>(ServletContextInitializerBeans.java:96) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.getServletContextInitializerBeans(ServletWebServerApplicationContext.java:271) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.selfInitialize(ServletWebServerApplicationContext.java:245) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.springframework.boot.web.embedded.tomcat.TomcatStarter.onStartup(TomcatStarter.java:52) ~[spring-boot-3.5.3.jar:3.5.3]
+	at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4464) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145) ~[na:na]
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:772) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1203) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1193) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145) ~[na:na]
+	at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:749) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:203) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardService.startInternal(StandardService.java:412) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:870) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:438) ~[tomcat-embed-core-10.1.42.jar:10.1.42]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:128) ~[spring-boot-3.5.3.jar:3.5.3]
+	... 13 common frames omitted
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'customUserDetailService': Unsatisfied dependency expressed through field 'userRepo': Error creating bean with name 'userRepository' defined in com.mit.StayNest.Repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:788) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:768) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1683) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1628) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:785) ~[spring-beans-6.2.8.jar:6.2.8]
+	... 55 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'userRepository' defined in com.mit.StayNest.Repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyPropertyValues(AbstractAutowireCapableBeanFactory.java:1725) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1474) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1745) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1628) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:785) ~[spring-beans-6.2.8.jar:6.2.8]
+	... 68 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jpaSharedEM_entityManagerFactory': Cannot resolve reference to bean 'entityManagerFactory' while setting constructor argument
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:377) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveValueIfNecessary(BeanDefinitionValueResolver.java:135) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveConstructorArguments(ConstructorResolver.java:691) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:513) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365) ~[spring-beans-6.2.8.jar:6.2.8]
+	... 81 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1826) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:607) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.BeanDefinitionValueResolver.resolveReference(BeanDefinitionValueResolver.java:365) ~[spring-beans-6.2.8.jar:6.2.8]
+	... 93 common frames omitted
+Caused by: jakarta.persistence.PersistenceException: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:431) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1873) ~[spring-beans-6.2.8.jar:6.2.8]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1822) ~[spring-beans-6.2.8.jar:6.2.8]
+	... 100 common frames omitted
+Caused by: org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:74) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:39) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcConnection(ImprovedExtractionContextImpl.java:63) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcDatabaseMetaData(ImprovedExtractionContextImpl.java:70) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.extract.internal.InformationExtractorJdbcDatabaseMetaDataImpl.processTableResultSet(InformationExtractorJdbcDatabaseMetaDataImpl.java:65) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.extract.internal.AbstractInformationExtractorImpl.getTables(AbstractInformationExtractorImpl.java:570) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.extract.internal.DatabaseInformationImpl.getTablesInformation(DatabaseInformationImpl.java:122) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:72) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:233) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:112) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:280) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:144) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:141) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:324) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:463) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1517) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390) ~[spring-orm-6.2.8.jar:6.2.8]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419) ~[spring-orm-6.2.8.jar:6.2.8]
+	... 104 common frames omitted
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:165) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:55) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:837) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:420) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:238) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:139) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:368) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:205) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:483) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:571) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:101) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-6.3.0.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:126) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:483) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:46) ~[hibernate-core-6.6.18.Final.jar:6.6.18.Final]
+	... 125 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:52) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:95) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:140) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:156) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:79) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:142) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:961) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	... 138 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:752) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:144) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:53) ~[mysql-connector-j-9.2.0.jar:9.2.0]
+	... 141 common frames omitted
+
+2025-09-11T07:38:46.562+05:30  INFO 12804 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Starting StayNestApplication using Java 22 with PID 12804 (D:\StayNest\StayNest\target\classes started by hp in D:\StayNest\StayNest)
+2025-09-11T07:38:46.564+05:30 DEBUG 12804 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-09-11T07:38:46.567+05:30  INFO 12804 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-09-11T07:38:47.895+05:30  INFO 12804 --- [StayNest] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11T07:38:48.030+05:30  INFO 12804 --- [StayNest] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 114 ms. Found 5 JPA repository interfaces.
+2025-09-11T07:38:49.072+05:30  INFO 12804 --- [StayNest] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2025-09-11T07:38:49.094+05:30  INFO 12804 --- [StayNest] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-11T07:38:49.094+05:30  INFO 12804 --- [StayNest] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-09-11T07:38:49.188+05:30  INFO 12804 --- [StayNest] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-11T07:38:49.190+05:30  INFO 12804 --- [StayNest] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2544 ms
+2025-09-11T07:38:49.488+05:30  INFO 12804 --- [StayNest] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11T07:38:49.572+05:30  INFO 12804 --- [StayNest] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-09-11T07:38:49.641+05:30  INFO 12804 --- [StayNest] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-11T07:38:50.130+05:30  INFO 12804 --- [StayNest] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11T07:38:50.195+05:30  INFO 12804 --- [StayNest] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-11T07:38:50.911+05:30  INFO 12804 --- [StayNest] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5b1ff8cd
+2025-09-11T07:38:50.915+05:30  INFO 12804 --- [StayNest] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-11T07:38:51.072+05:30  WARN 12804 --- [StayNest] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-11T07:38:51.077+05:30  WARN 12804 --- [StayNest] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-09-11T07:38:51.117+05:30  INFO 12804 --- [StayNest] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11T07:38:52.640+05:30  INFO 12804 --- [StayNest] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11T07:38:52.879+05:30  INFO 12804 --- [StayNest] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11T07:38:53.426+05:30 DEBUG 12804 --- [StayNest] [main] c.m.S.Security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2025-09-11T07:38:53.541+05:30  WARN 12804 --- [StayNest] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-11T07:38:53.611+05:30  INFO 12804 --- [StayNest] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailService
+2025-09-11T07:38:53.952+05:30  INFO 12804 --- [StayNest] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-11T07:38:55.827+05:30  INFO 12804 --- [StayNest] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+2025-09-11T07:38:55.850+05:30  INFO 12804 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Started StayNestApplication in 10.658 seconds (process running for 11.25)
+2025-09-11T07:45:15.002+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-11T07:45:15.017+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-11T07:45:15.089+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 69 ms
+2025-09-11T07:45:15.346+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:15.348+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:15.824+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.StayNest.Controller.AuthController   : Login attempt as USER for email: sahasnagar0123@gmail.com
+2025-09-11T07:45:17.126+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.StayNest.Controller.AuthController   : Login successful as USER: sahasnagar0123@gmail.com
+2025-09-11T07:45:18.806+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:19.026+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.064+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.074+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.108+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:19.145+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:19.159+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.167+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.172+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.177+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.182+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.193+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.527+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:19.549+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:19.550+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:19.552+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.559+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:45:19.561+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.568+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:19.707+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:19.708+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:19.713+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:45:39.357+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:39.383+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:39.388+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Controller.BookingController       : Fetching booking details for ID: 1754626401096
+2025-09-11T07:45:39.391+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Services.BookingServiceImpl        : Fetching booking by ID: 1754626401096
+2025-09-11T07:45:39.495+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:39.521+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:39.525+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.BookingController       : Fetching booking details for ID: 1754626401096
+2025-09-11T07:45:39.526+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Services.BookingServiceImpl        : Fetching booking by ID: 1754626401096
+2025-09-11T07:45:49.318+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:49.353+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.359+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.367+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.373+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:49.380+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:49.403+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.407+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.408+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.413+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.416+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.424+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.497+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:49.501+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:49.501+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:49.503+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:45:49.519+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.529+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.548+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:49.802+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:49.803+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:49.805+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:45:51.602+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:51.626+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:51.629+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Controller.ListingController       : Fetching all listings
+2025-09-11T07:45:51.631+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Services.ListingServiceImpl        : Fetching all listings
+2025-09-11T07:45:51.685+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Services.ListingServiceImpl        : Total no. of Listings : 16 
+2025-09-11T07:45:51.686+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-10] c.m.S.Controller.ListingController       : Total listings: 16
+2025-09-11T07:45:51.733+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:45:51.752+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:45:51.756+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Controller.ListingController       : Fetching all listings
+2025-09-11T07:45:51.756+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Services.ListingServiceImpl        : Fetching all listings
+2025-09-11T07:45:51.794+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Services.ListingServiceImpl        : Total no. of Listings : 16 
+2025-09-11T07:45:51.797+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Controller.ListingController       : Total listings: 16
+2025-09-11T07:45:56.018+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:56.020+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:56.025+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Controller.ListingController       : Fetching listing with ID: 1753420610347
+2025-09-11T07:45:56.025+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Services.ListingServiceImpl        : Fetching specific listing with ID: 1753420610347
+2025-09-11T07:45:56.062+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:56.062+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:56.066+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.ListingController       : Fetching listing with ID: 1753420610347
+2025-09-11T07:45:56.066+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Services.ListingServiceImpl        : Fetching specific listing with ID: 1753420610347
+2025-09-11T07:45:56.071+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:56.072+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:56.076+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for listing ID: 1753420610347
+2025-09-11T07:45:56.094+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:45:56.094+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:45:56.096+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for listing ID: 1753420610347
+2025-09-11T07:46:20.744+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:20.765+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:20.799+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:20.805+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Controller.BookingController       : User sahasnagar0123@gmail.com is booking listing 1753420610347
+2025-09-11T07:46:20.810+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Services.BookingServiceImpl        : Creating booking for listing ID: 1753420610347 by tenant ID: 1
+2025-09-11T07:46:20.810+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Services.ListingServiceImpl        : Fetching specific listing with ID: 1753420610347
+2025-09-11T07:46:20.913+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Services.BookingServiceImpl        : Booking created successfully with ID: 1757556980700
+2025-09-11T07:46:26.012+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] com.mit.StayNest.Services.EmailService   : Email sent successfully to: sahasnagar0123@gmail.com
+2025-09-11T07:46:26.013+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Services.BookingServiceImpl        : Booking email sent to tenant sahasnagar0123@gmail.com 
+2025-09-11T07:46:29.846+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] com.mit.StayNest.Services.EmailService   : Email sent successfully to: sdgujar14@gmail.com
+2025-09-11T07:46:29.849+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Services.BookingServiceImpl        : Booking email sent to owner sdgujar14@gmail.com 
+2025-09-11T07:46:35.551+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:35.583+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.591+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.601+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.611+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:35.621+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:35.645+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.650+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.651+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.656+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.657+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-1] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.664+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.731+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:35.733+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:46:35.734+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:46:35.735+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:46:35.752+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.761+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.778+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:35.859+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:46:35.860+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:46:35.866+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-8] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:46:45.767+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:45.792+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:45.794+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Controller.BookingController       : Fetching booking details for ID: 1757556980700
+2025-09-11T07:46:45.795+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-3] c.m.S.Services.BookingServiceImpl        : Fetching booking by ID: 1757556980700
+2025-09-11T07:46:45.812+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:46:45.830+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:46:45.833+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Controller.BookingController       : Fetching booking details for ID: 1757556980700
+2025-09-11T07:46:45.833+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Services.BookingServiceImpl        : Fetching booking by ID: 1757556980700
+2025-09-11T07:49:47.043+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:49:47.850+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:49:47.891+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.BookingController       : Fetching booking details for ID: 1757556980700
+2025-09-11T07:49:47.894+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Services.BookingServiceImpl        : Fetching booking by ID: 1757556980700
+2025-09-11T07:49:48.078+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:49:48.107+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:49:48.109+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Controller.BookingController       : Fetching booking details for ID: 1757556980700
+2025-09-11T07:49:48.109+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Services.BookingServiceImpl        : Fetching booking by ID: 1757556980700
+2025-09-11T07:51:14.100+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:51:14.135+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.152+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.161+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-4] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.205+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:51:14.219+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:51:14.226+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.233+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.StayNest.Controller.UserController   : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.239+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.240+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-2] c.m.StayNest.Controller.UserController   : Fetching current user from token: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.246+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.252+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-7] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.397+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJzYWhhc25hZ2FyMDEyM0BnbWFpbC5jb20iLCJpYXQiOjE3NTc1NTY5MTcsImV4cCI6MTc1NzU3NDkxN30.zEz9kPH8itV_RPK-YsbknV0xIuiNnvwcEv2iw_Cj5wsA8oRMYOUHz-AxQO1TJWztSbM0u3MWl0YL3OhReDa-8g
+2025-09-11T07:51:14.402+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:51:14.403+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:51:14.405+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-5] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T07:51:14.432+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Security.JwtAuthenticationFilter   : Authentication set for user: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.446+05:30 DEBUG 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.BookingController       : Extracted email from token: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.458+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-6] c.m.S.Controller.BookingController       : Fetching bookings for user: sahasnagar0123@gmail.com
+2025-09-11T07:51:14.601+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Security.JwtAuthenticationFilter   : Authorization Header: null
+2025-09-11T07:51:14.602+05:30  WARN 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.S.Security.JwtAuthenticationFilter   : Invalid Authorization header format.
+2025-09-11T07:51:14.606+05:30  INFO 12804 --- [StayNest] [http-nio-8086-exec-9] c.m.StayNest.Services.ReviewServiceImpl  : Fetching reviews for tenant ID: 1
+2025-09-11T14:55:12.233+05:30  INFO 11300 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Starting StayNestApplication using Java 22 with PID 11300 (D:\StayNest\StayNest\target\classes started by hp in D:\StayNest\StayNest)
+2025-09-11T14:55:12.238+05:30 DEBUG 11300 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Running with Spring Boot v3.5.3, Spring v6.2.8
+2025-09-11T14:55:12.241+05:30  INFO 11300 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-09-11T14:55:13.560+05:30  INFO 11300 --- [StayNest] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-11T14:55:13.704+05:30  INFO 11300 --- [StayNest] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 128 ms. Found 5 JPA repository interfaces.
+2025-09-11T14:55:14.697+05:30  INFO 11300 --- [StayNest] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8086 (http)
+2025-09-11T14:55:14.717+05:30  INFO 11300 --- [StayNest] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-11T14:55:14.718+05:30  INFO 11300 --- [StayNest] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-09-11T14:55:14.800+05:30  INFO 11300 --- [StayNest] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-11T14:55:14.801+05:30  INFO 11300 --- [StayNest] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2477 ms
+2025-09-11T14:55:15.124+05:30  INFO 11300 --- [StayNest] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-11T14:55:15.272+05:30  INFO 11300 --- [StayNest] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2025-09-11T14:55:15.365+05:30  INFO 11300 --- [StayNest] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-11T14:55:15.838+05:30  INFO 11300 --- [StayNest] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-11T14:55:15.880+05:30  INFO 11300 --- [StayNest] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-11T14:55:16.804+05:30  INFO 11300 --- [StayNest] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1308ef19
+2025-09-11T14:55:16.806+05:30  INFO 11300 --- [StayNest] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-11T14:55:16.994+05:30  WARN 11300 --- [StayNest] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-11T14:55:16.995+05:30  WARN 11300 --- [StayNest] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-09-11T14:55:17.033+05:30  INFO 11300 --- [StayNest] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-11T14:55:18.530+05:30  INFO 11300 --- [StayNest] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-11T14:55:19.001+05:30  INFO 11300 --- [StayNest] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-11T14:55:20.777+05:30 DEBUG 11300 --- [StayNest] [main] c.m.S.Security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2025-09-11T14:55:21.513+05:30  WARN 11300 --- [StayNest] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-11T14:55:22.079+05:30  INFO 11300 --- [StayNest] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailService
+2025-09-11T14:55:22.709+05:30  INFO 11300 --- [StayNest] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-11T14:55:27.647+05:30  INFO 11300 --- [StayNest] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8086 (http) with context path '/'
+2025-09-11T14:55:27.681+05:30  INFO 11300 --- [StayNest] [main] com.mit.StayNest.StayNestApplication     : Started StayNestApplication in 16.361 seconds (process running for 17.067)
+2025-09-11T15:12:22.704+05:30  WARN 11300 --- [StayNest] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m35s762ms994µs700ns).
+2025-09-11T15:13:45.127+05:30  WARN 11300 --- [StayNest] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m22s422ms594µs400ns).
+2025-09-11T15:22:40.913+05:30  WARN 11300 --- [StayNest] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m25s747ms223µs800ns).
+2025-09-11T15:36:44.895+05:30  WARN 11300 --- [StayNest] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m33s779ms709µs500ns).
